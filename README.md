@@ -14,7 +14,7 @@ Animated, hand-coded site for techiboyllc.com (plain HTML/CSS/JS — no build st
 | `assets/` | Logo, portfolio images (WebP), social preview image, touch icon |
 | `classic/` | The previous liquid-glass design, kept as a self-contained backup |
 | `animated/` | Redirects old `/animated/` links to the homepage |
-| `robots.txt`, `sitemap.xml` | Tell search engines what to crawl and list every public page |
+| `robots.txt`, `sitemap.xml` | Tell search engines what to crawl and list the pages meant for search results |
 | `llms.txt` | Plain-text summary of the business for AI assistants (ChatGPT, Gemini, Claude); update it when services or prices change |
 | `404.html` | "Page not found" page served by GitHub Pages |
 | `favicon.ico`, `site.webmanifest`, `assets/icon-*.png` | Icons for browsers and Google search results |
@@ -37,8 +37,10 @@ scroll or entrance animation.
 - Each page has a keyword-focused title and description, a canonical URL and link-preview tags.
 - The homepage carries structured data for Google: organisation (name, logo, contact), website name,
   the logo design service with the three plan prices, and the FAQ.
-- `sitemap.xml` lists the homepage (with portfolio images) and the legal pages. Update its `lastmod`
-  dates when a page changes, and add any new page to it.
+- `sitemap.xml` lists the homepage (with portfolio images). Update its `lastmod` date when the page
+  changes, and add any new page meant for search results to it.
+- The Privacy, Terms and Refund pages are marked `noindex` (and left out of the sitemap) so a search for
+  the business shows one result, the homepage with its section links. They stay linked from the footer.
 - `/classic/` (previous design) and `/animated/` (old address) are marked `noindex` so they don't compete
   with the homepage.
 - All text is in the HTML and stays visible if JavaScript fails; the 3D scene loads after the page.
